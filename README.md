@@ -1,5 +1,8 @@
 # ACM AI - End-to-End 3D Reconstruction & Gaussian Splatting Pipeline
 
+<img width="322" height="315" alt="Screenshot 2026-12-01 at 11 21 37 PM" src="https://github.com/user-attachments/assets/e7d115e1-47ec-463a-a7ce-062991bf194a" />
+
+
 An automated, production-ready pipeline uniting **physical video capture, uniform frame extraction, adaptive blur filtering, resolution normalization, Structure-from-Motion (COLMAP), and 3D Gaussian Splatting (3DGS)** model export.
 
 ---
